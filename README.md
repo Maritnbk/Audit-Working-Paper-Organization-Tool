@@ -2,7 +2,7 @@
 
 把目标文件夹中的 Word / Excel / PDF / 图片自动整理成便于打印的 **A4 竖向汇总 PDF**。
 
-不想安装 Python 的 Windows 用户：可到 [Releases](../../releases) 下载 `底稿资料整理-Windows-x64.zip`，解压后双击 `底稿资料整理.exe` 即可使用（默认调用电脑已安装的微软 Office 转换 Word/Excel）。
+不想安装 Python 的 Windows 用户：可到 [Releases](https://github.com/Maritnbk/Audit-Working-Paper-Organization-Tool/releases) 下载最新版的 `Audit-Working-Paper-Organization-Tool-Windows-x64.zip`，解压后进入 `底稿资料整理` 文件夹双击 `底稿资料整理.exe` 即可使用（默认调用电脑已安装的微软 Office 转换 Word/Excel）。
 
 ## 输出规则
 
