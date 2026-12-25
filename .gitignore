@@ -1,0 +1,20 @@
+# Python 缓存与打包产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.venv/
+venv/
+
+# 本地测试资料与输出（含客户底稿，严禁上传）
+测试文件/
+*-已排版.pdf
+
+# 本地工具链与免安装依赖
+.pylibs/
+.tools/
+.fonts/
+.tmp_*/
+
+# 分发目录（打包产物通过 Release 发布，不进 git 仓库）
+dist/
